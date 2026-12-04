@@ -8,7 +8,7 @@ anyio==4.14.2
     #   starlette
 cachetools==7.1.7
     # via mlflow-skinny
-certifi==2026.7.22
+certifi==2026.11.20
     # via requests
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
@@ -34,7 +34,7 @@ fastapi==0.141.1
     #   mlflow-skinny
 gitdb==4.0.12
     # via gitpython
-gitpython==3.2.0
+gitpython==3.2.1
     # via mlflow-skinny
 google-auth==2.56.3
     # via databricks-sdk
@@ -75,16 +75,16 @@ numpy==2.5.2 ; python_full_version >= '3.12'
     #   scikit-learn
     #   scipy
     #   skops
-opentelemetry-api==1.44.0
+opentelemetry-api==1.45.3
     # via
     #   mlflow-skinny
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
 opentelemetry-proto==1.44.0
     # via mlflow-skinny
-opentelemetry-sdk==1.44.0
+opentelemetry-sdk==1.45.3
     # via mlflow-skinny
-opentelemetry-semantic-conventions==0.65b0
+opentelemetry-semantic-conventions==0.66b3
     # via opentelemetry-sdk
 packaging==26.3
     # via
@@ -101,7 +101,7 @@ protobuf==6.33.6
     #   databricks-sdk
     #   mlflow-skinny
     #   opentelemetry-proto
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
