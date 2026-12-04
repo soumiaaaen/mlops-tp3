@@ -146,3 +146,7 @@ def test_cors_origins_are_explicitly_configurable(monkeypatch):
         "http://localhost:3000",
         "http://localhost:4173",
     ]
+
+
+def test_controlled_failure():
+    assert False, "controlled CI failure for TP3 evidence"
